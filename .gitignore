@@ -1,0 +1,31 @@
+# Python virtual environments
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Build outputs & simulation artifacts
+build/
+out/
+dist/
+obj_dir/
+work/
+simv*
+csrc/
+*.daidir/
+*.log
+*.key
+
+# Run directories
+run/
+runs/
+sim/
+
+# Waveforms
+*.vcd
+*.fst
+*.ghw
+*.wlf
+*.fsdb
+*.shm/
